@@ -8,7 +8,7 @@
     ".": "./src/index.js"
   },
   "bin": {
-    "mc-log-to-db": "./src/cli.js"
+    "mc-log-to-db": "src/cli.js"
   },
   "files": [
     "src",
