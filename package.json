@@ -1,6 +1,6 @@
 {
   "name": "mc-log-to-db",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Parse Minecraft server logs into structured events and play sessions, and store them in a database with Prisma",
   "type": "module",
   "main": "./src/index.js",
