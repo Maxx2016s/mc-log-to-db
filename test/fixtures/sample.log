@@ -1,0 +1,22 @@
+[09:00:01] [main/INFO]: Starting minecraft server version 1.20.4
+[09:00:09] [Server thread/INFO]: Done (3.456s)! For help, type "help"
+[09:10:00] [User Authenticator #1/INFO]: UUID of player Steve is 11111111-1111-1111-1111-111111111111
+[09:10:02] [Server thread/INFO]: Steve[/203.0.113.7:54321] logged in with entity id 101 at (12.5, 64.0, -30.25)
+[09:10:02] [Server thread/INFO]: Steve joined the game
+[09:11:00] [Server thread/INFO]: Alex joined the game
+[09:12:30] [Server thread/INFO]: <Steve> was slain by lag, lol
+[09:13:00] [Server thread/INFO]: [Not Secure] <Alex> hello there
+[09:14:00] [Server thread/INFO]: Steve was slain by Zombie
+[09:15:00] [Server thread/INFO]: Alex was shot by Skeleton
+[09:16:00] [Server thread/INFO]: Steve was slain by Alex using Diamond Sword
+[09:17:00] [Server thread/INFO]: Alex fell from a high place
+[09:17:00] [Server thread/INFO]: Alex fell from a high place
+[09:18:00] [Server thread/INFO]: Steve has made the advancement [Stone Age]
+[09:19:00] [Server thread/INFO]: Alex has completed the challenge [Return to Sender]
+[09:20:00] [Server thread/INFO]: Steve issued server command: /gamemode creative
+[09:21:00] [Server thread/INFO]: [Server] maintenance in 5 minutes
+[09:22:00] [Server thread/INFO]: Steve lost connection: Disconnected
+[09:22:00] [Server thread/INFO]: Steve left the game
+	at net.minecraft.server.Main.main(Main.java:1)
+[09:30:00] [Server thread/INFO]: Alex left the game
+[09:31:00] [Server thread/INFO]: Stopping server

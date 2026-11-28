@@ -1,0 +1,43 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+// one row per parsed log line that we understood (or "other")
+model McEvent {
+  id       String   @id @default(auto()) @map("_id") @db.ObjectId
+  eventKey String   @unique // hash of time + thread + message + occurrence, makes imports idempotent
+  ts       DateTime
+  type     String   // join, leave, login, disconnect, chat, death, advancement, command, server_start, server_ready, server_stop, server_message, other
+  player   String?
+  cause    String?  // deaths only: fall, slain, shot, lava, ...
+  killer   String?  // deaths only: mob or player name
+  level    String   // INFO, WARN, ERROR
+  thread   String
+  data     Json     // type-specific details (chat message, coordinates, advancement name, ...)
+  raw      String   // original log line
+  source   String   // file the line came from
+  lineNo   Int
+
+  // indexes for the common queries: "events of type X over time" and "what did player P do"
+  @@index([type, ts])
+  @@index([player, type])
+  @@index([killer])
+}
+
+// one row per join -> leave pair
+model McSession {
+  id          String    @id @default(auto()) @map("_id") @db.ObjectId
+  sessionKey  String    @unique // player|joinedAt
+  player      String
+  joinedAt    DateTime
+  leftAt      DateTime? // null while still online or if the leave was never logged
+  durationSec Int?
+  endedBy     String    // leave, server_stop, unknown, open
+
+  @@index([player, joinedAt])
+}

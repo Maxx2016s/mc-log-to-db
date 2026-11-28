@@ -1,0 +1,46 @@
+{
+  "name": "mc-log-to-db",
+  "version": "0.1.0",
+  "description": "Parse Minecraft server logs into structured events and play sessions, and store them in a database with Prisma",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "mc-log-to-db": "./src/cli.js"
+  },
+  "files": [
+    "src",
+    "prisma",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.3"
+  },
+  "keywords": [
+    "minecraft",
+    "log",
+    "parser",
+    "prisma",
+    "mongodb",
+    "analytics"
+  ],
+  "license": "MIT",
+  "author": "Maxx2016s",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YOUR_USERNAME/mc-log-to-db.git"
+  },
+  "peerDependencies": {
+    "@prisma/client": ">=5"
+  },
+  "peerDependenciesMeta": {
+    "@prisma/client": {
+      "optional": true
+    }
+  }
+}
