@@ -33,7 +33,7 @@
   "author": "Maxx2016s",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/YOUR_USERNAME/mc-log-to-db.git"
+    "url": "git+https://github.com/Maxx2016s/mc-log-to-db.git"
   },
   "peerDependencies": {
     "@prisma/client": ">=5"
